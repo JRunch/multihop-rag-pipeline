@@ -1,0 +1,50 @@
+# Generated retrieval / generation outputs (large, regeneratable)
+output/
+output(*)/
+output2/
+
+# Logs
+logs/
+*.log
+
+# Dataset (downloaded separately from MultiHopRAG)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+.eggs/
+build/
+dist/
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Model / HF caches
+.cache/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
